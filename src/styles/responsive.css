@@ -1,0 +1,37 @@
+/* Screens too short for the main layout. Everything taller keeps the approved design untouched. */
+
+/* Small phones, upright */
+@media(max-width:760px) and (max-height:700px) and (orientation:portrait){
+  #vision .long .in{padding-top:64px;padding-bottom:20px}
+  #ask li{padding-block:3px}#ask span{font-size:12px;line-height:1.4}#ask b{font-size:16px}
+  #connect .in{padding-top:72px;padding-bottom:18px}#connect h2{font-size:34px}#connect .in p{margin-top:10px}#connect .in .ch{margin:0 0 10px}
+  .end{gap:8px}
+}
+@media(max-width:340px) and (orientation:portrait){#ask li{padding-block:2px}#ask span{font-size:11px;line-height:1.3}#ask b{font-size:15px}.two{gap:12px;margin-top:14px}}
+
+/* Phones on their side */
+@media(max-height:480px) and (orientation:landscape){
+  header{padding-block:10px}
+  .in{padding-top:64px;padding-bottom:20px}.b .in{padding-bottom:20px}
+  .in p{margin-top:12px;font-size:15px;line-height:1.5}.in .ch{margin:0 0 8px}
+  .in h2{font-size:clamp(26px,4vw,36px)}
+
+  #surface .in{padding-top:60px;padding-bottom:16px}
+  #surface h1{font-size:21vh;line-height:.88}#surface h1 small{display:inline;margin:0 0 0 1.2em}
+  #surface .low{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) auto;gap:28px;padding-right:20px}
+  #surface .low h2{font-size:21px}#surface .low p{font-size:13px;line-height:1.45;padding:0}
+  #cue{flex-direction:column;font-size:12px}#cue::after{width:1px;height:30px}
+
+  .two{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:16px}.two>div{padding-top:10px;margin-right:0}
+  .two>div:last-child{padding-right:20px}.two h3{font-size:17px}.two p{margin-top:6px!important;font-size:14px}
+
+  #vision .long .in{padding-top:58px;padding-bottom:12px}
+  #ask{width:100%}
+  #ask li{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:20px;padding:3px 26px 3px 0}
+  #ask span{font-size:12px;line-height:1.3}#ask b{font-size:16px}
+
+  #connect .in{padding-top:58px;padding-bottom:10px}
+  #connect h2{max-width:none;font-size:clamp(26px,4.4vw,38px)}#connect .in p{max-width:none;margin-top:6px}#connect .in .ch{margin:0 0 4px}
+  .end{grid-template-columns:minmax(0,1fr) auto;gap:20px}
+  #links{font-size:16px}#links span{width:74px;margin:0}.ever{padding-right:20px!important}
+}

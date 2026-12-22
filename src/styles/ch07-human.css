@@ -1,0 +1,7 @@
+#human{padding:20vh var(--gut) 14vh;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:8vw;align-items:center;min-height:140vh;align-content:center}
+#human figure{margin:0;aspect-ratio:3/4;width:min(100%,61vh);justify-self:center;position:relative;overflow:hidden;background:#02040c}
+#human figure img{width:100%;height:100%;object-fit:cover;display:block}
+#human h2{font:300 clamp(38px,4.6vw,72px)/1.05 Newsreader,Georgia,serif;letter-spacing:-.02em;margin-bottom:38px}
+#human .say p{font:300 clamp(20px,1.75vw,27px)/1.5 Newsreader,Georgia,serif;color:#dcdee6;margin-top:1em;max-width:30em}
+#human .ch{font:400 15px/1.6 Archivo,sans-serif!important;color:var(--grey)!important;margin:0 0 20px!important}
+@media(max-width:760px){#human{grid-template-columns:minmax(0,1fr);gap:44px;padding-block:18vh}#human figure{width:86%;justify-self:start}#human .say{padding-right:12px}}

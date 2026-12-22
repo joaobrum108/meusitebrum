@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>João Pedro Brum</title>
+<meta name="description" content="João Pedro Brum, software engineer from Brazil. An interactive, scroll-driven autobiography.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..600&family=Newsreader:ital,opsz,wght@0,6..72,300..400;1,6..72,300..400&display=swap">
+</head>
+<body>
+<div class="fallback" aria-hidden="true"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<header id="top">
+  <a class="mono" href="#surface" aria-label="JP. João Pedro Brum">JP.</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav" data-t="menu">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#journey" data-t="n1">Journey</a><a href="#engineering" data-t="n2">Engineering</a><a href="#intelligence" data-t="n3">Intelligence</a><a href="#creations" data-t="n4">Creations</a><a href="#vision" data-t="n5">Vision</a><a href="#connect" data-t="n6">Connect</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button id="lang-pt" lang="pt-BR" aria-label="Português">PT</button><button id="lang-en" aria-label="English">EN</button></div>
+</header>
+
+<div id="gauge" role="navigation" aria-label="Chapters"><i id="fill"></i><i id="water"></i></div>
+
+<main>
+<section id="surface" data-ch="The surface">
+  <div class="beat hero"><div class="in">
+    <h1><b>João Pedro</b><b>Brum<small data-t="br">— Brazil</small></b></h1>
+    <div class="low">
+      <h2 data-t="h0">Development was just the tip of the iceberg.</h2>
+      <p data-t="p0">I'm João Pedro Brum. A software engineer, product builder and curious mind exploring the intersection of technology, intelligence and the future.</p>
+      <a id="cue" href="#journey" data-t="cue">Scroll to discover</a>
+    </div>
+  </div></div>
+  <div class="beat c"><div class="in"><h2 data-t="h0b">Beyond the surface</h2></div></div>
+</section>
+
+<section id="journey" data-ch="Where it all started">
+  <div class="beat"><div class="in">
+    <p class="ch" data-t="c1">Where it all started</p>
+    <h2 data-t="h1">Before building technology, I wanted to understand it.</h2>
+    <p data-t="p1">I came in through the part most people never see: IT infrastructure, equipment to configure, connections to bring up, faults to trace.</p>
+  </div></div>
+  <div class="beat r"><div class="in">
+    <h2 data-t="h1b">Every fault was a question.</h2>
+    <p data-t="p1b">Something stops working and there is always a reason. Networks taught me how to look for it: follow the connection, isolate the point, test, try again.</p>
+  </div></div>
+  <div class="beat b"><div class="in">
+    <h2 data-t="h1c">One answer led to another.</h2>
+    <p data-t="p1c">Equipment, connectivity, systems, the people who depend on them. Each thing I learned linked to the next, and that base still holds up what I build today.</p>
+  </div></div>
+</section>
+
+<section id="engineering" data-ch="The first layer">
+  <div class="beat"><div class="in">
+    <p class="ch" data-t="c2">The first layer</p>
+    <h2 data-t="h2">Code became my way of creating.</h2>
+    <p data-t="p2">At Redfox Internet I went from the infrastructure that keeps things connected to the software that runs on top of it. What I understood could finally turn into something that didn't exist before.</p>
+  </div></div>
+  <div class="beat r"><div class="in">
+    <h2 data-t="h2b">Fragments, until they work together.</h2>
+    <p data-t="p2b">TypeScript and JavaScript from end to end. Vue.js, React and Nuxt on the side people touch. Node.js and REST APIs behind it. PostgreSQL and MySQL underneath.</p>
+  </div></div>
+  <div class="beat b"><div class="in">
+    <h2 data-t="h2c">In production, someone is counting on it.</h2>
+    <p data-t="p2c">Fullstack development, integrations between systems, applications in daily use. With time the responsibility widened, from writing a feature to answering for how the software gets built.</p>
+  </div></div>
+  <div class="beat c"><div class="in"><h2 data-t="h2d">But writing code was only the beginning.</h2></div></div>
+</section>
+
+<div id="labels" aria-hidden="true"></div>
+<section id="systems" data-ch="Thinking beyond code">
+  <div class="beat"><div class="in">
+    <p class="ch" data-t="c3">Thinking beyond code</p>
+    <h2 data-t="h3">I stopped thinking only about code. I started thinking about systems.</h2>
+    <p data-t="p3">The work starts earlier, in understanding the problem, and it lasts longer, in every decision someone will have to live with.</p>
+  </div></div>
+  <div class="beat"><div class="in">
+    <h2 class="nar" data-t="h3b">Open one up and you find layers.</h2>
+    <p data-t="p3b">Interface, application, business rules, data, infrastructure. A change in one is felt in all the others.</p>
+  </div></div>
+  <div class="beat"><div class="in">
+    <h2 class="big">16</h2>
+    <p data-t="p3c">internal applications with their repository, authentication and access control layers refactored. Changing the same layer sixteen times shows you what a standard is worth.</p>
+  </div></div>
+  <div class="beat r"><div class="in">
+    <h2 class="pair"><s>MySQL</s> <span>PostgreSQL</span></h2>
+    <p data-t="p3d">Migrating a database is moving the foundation while the building stays open. It asks for more patience than code.</p>
+  </div></div>
+  <div class="beat b"><div class="in">
+    <h2 data-t="h3e">Closer to the decision.</h2>
+    <p data-t="p3e">Modular corporate platforms, ERP integrations, deploys on Linux servers. And, with stakeholders at the table, a voice in what gets built, on which architecture and to which standards.</p>
+  </div></div>
+</section>
+
+<section id="intelligence" data-ch="A new frontier">
+  <div class="beat"><div class="in">
+    <p class="ch" data-t="c4">A new frontier</p>
+    <h2 data-t="h4">Then came intelligence.</h2>
+    <p data-t="p4">Software taught me how to build systems. Artificial intelligence is expanding my understanding of what those systems can become.</p>
+  </div></div>
+  <div class="beat b"><div class="in">
+    <h2 data-t="h4b">Solid ground, open territory.</h2>
+    <div class="two">
+      <div><h3 data-t="t4a">What I work with today</h3><p data-t="p4a">Fullstack engineering, APIs, data, integrations and software running in production.</p></div>
+      <div><h3 data-t="t4b">What I'm studying and building toward</h3><p data-t="p4b">Applied AI engineering: large language models, retrieval-augmented generation, agents, context engineering, structured outputs, conversational systems and intelligent automation.</p></div>
+    </div>
+  </div></div>
+  <div class="beat r"><div class="in">
+    <h2 data-t="h4c">I want to work where they meet.</h2>
+    <p data-t="p4c">A model alone can answer. Connected to real data, rules and applications, it can take part in the work. Learning to build that connection is where I am now.</p>
+  </div></div>
+</section>
+
+<section id="creations" data-ch="The builder within">
+  <div class="beat c"><div class="in">
+    <p class="ch" data-t="c5">The builder within</p>
+    <h2 data-t="h5">I don't just explore ideas. I build them.</h2>
+    <p data-t="p5">These are initiatives of my own. Each one is a different way of finding out what technology is good for.</p>
+  </div></div>
+  <!-- products are added here from js/content.js -->
+  <div class="beat" id="next"><div class="in">
+    <h2 data-t="h5n">The next one has no name yet.</h2>
+    <p data-t="p5n">This space stays open for whatever I start next.</p>
+  </div></div>
+</section>
+
+<section id="vision" data-ch="Beyond the present">
+  <div class="beat"><div class="in">
+    <p class="ch" data-t="c6">Beyond the present</p>
+    <h2 data-t="h6">Technology is evolving. So am I.</h2>
+    <p data-t="p6">My curiosity goes well past my job. I'm not a specialist in what comes next here. I read, test, and keep asking.</p>
+  </div></div>
+  <div class="beat long"><div class="in"><ul id="ask"></ul></div></div>
+</section>
+
+<section id="human" data-ch="The human behind it all">
+  <figure id="photo"><img src="/photo.jpg" width="1086" height="1448" alt="João Pedro Brum"></figure>
+  <div class="say">
+    <p class="ch" data-t="c7">The human behind it all</p>
+    <h2 data-t="h7">More than a professional title.</h2>
+    <p data-t="p7a">I don't want to define myself by a single technology, programming language or professional title.</p>
+    <p data-t="p7b">I'm interested in understanding how things work, questioning what already exists and exploring what could exist next.</p>
+    <p data-t="p7c">For me, technology is not the destination. It's a way to create, learn and discover.</p>
+  </div>
+</section>
+
+<section id="connect" data-ch="To be continued">
+  <div class="beat last"><div class="in">
+    <div>
+      <p class="ch" data-t="c8">To be continued</p>
+      <h2 data-t="h8">This is not the final version of me.</h2>
+      <p data-t="p8">There is still so much to learn, explore and build. The journey continues.</p>
+    </div>
+    <footer class="end">
+      <ul id="links">
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/joao-pedro-brum-0601a2282" target="_blank" rel="noopener">joao-pedro-brum</a></li>
+        <li><span>GitHub</span><a href="https://github.com/joaobrum108" target="_blank" rel="noopener">joaobrum108</a></li>
+        <li><span>Email</span><a href="mailto:joaobrum108@gmail.com">joaobrum108@gmail.com</a><button id="copy" data-t="copy">Copy</button></li>
+      </ul>
+      <p class="ever" data-t="ever">Always evolving.</p>
+    </footer>
+  </div></div>
+</section>
+</main>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

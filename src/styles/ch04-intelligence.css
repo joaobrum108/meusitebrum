@@ -1,0 +1,5 @@
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 7vw;max-width:none!important;width:100%;margin-top:44px}
+.two h3{font-size:clamp(20px,1.9vw,29px);font-weight:300;font-stretch:115%;line-height:1.2}
+.two p{margin-top:12px}
+.two>div{padding-top:20px;border-top:1px solid var(--white)}.two>div+div{border-top:1px dashed #9aa8ff}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:22px}.two>div{padding-top:12px;margin-right:22px}.two p{margin-top:6px!important;padding:0!important}}

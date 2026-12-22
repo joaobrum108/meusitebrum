@@ -1,0 +1,5 @@
+.st{color:var(--white)!important;font-size:15px!important;display:flex;gap:10px;align-items:center}
+.st::before{content:"";width:22px;height:0;border-top:1px dashed var(--white)}
+[data-k=text]{max-width:min(400px,30vw)!important}
+@media(max-width:760px){[data-k=text]{max-width:none!important}}
+.fine{font-size:14px!important;color:var(--grey)!important}

@@ -1,0 +1,2 @@
+/* Only what Quasar sets with more weight than a plain element selector. The rest is undone by base.css. */
+body.body--dark{color:var(--white);background:none}

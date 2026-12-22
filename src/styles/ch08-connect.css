@@ -1,0 +1,13 @@
+#connect .beat{height:230vh}
+#connect .in{justify-content:space-between;padding-top:17vh;padding-bottom:5vh}
+#connect .in>*{max-width:none}
+#connect h2{max-width:11em;font-size:clamp(38px,6.6vw,112px)}
+.end{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 6vw;align-items:end}
+#links{list-style:none;margin:0;padding:0;font-size:clamp(17px,1.6vw,23px)}
+#links li{display:flex;flex-wrap:wrap;gap:0 18px;align-items:baseline}
+#links span{color:var(--grey);font-size:15px;width:74px}
+#links a{text-underline-offset:6px;text-decoration-color:#9195a380;text-decoration-thickness:1px;min-height:44px;display:inline-flex;align-items:center;overflow-wrap:anywhere}
+#links a:hover{text-decoration-color:var(--white)}
+#links button{font-size:15px;color:var(--soft);min-height:44px;text-decoration:underline;text-underline-offset:5px}
+.ever{font-size:clamp(18px,1.7vw,26px)!important;font-stretch:118%;font-weight:300;color:var(--white)!important;margin:0!important}
+@media(max-width:760px){#connect .in{padding-bottom:30px}.end{grid-template-columns:minmax(0,1fr)}#links span{width:100%;margin-bottom:-10px}}

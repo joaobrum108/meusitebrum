@@ -1,0 +1,11 @@
+/* Depth gauge: one chapter above the waterline, everything else below it. */
+#gauge{position:fixed;z-index:4;right:calc(var(--gut)*.42);top:50%;height:56vh;transform:translateY(-50%);width:44px}
+#gauge::before{content:"";position:absolute;right:0;top:0;bottom:-9vh;width:1px;background:linear-gradient(#9195a366 86%,transparent)}
+#fill{position:absolute;right:0;top:0;width:1px;height:100%;background:var(--white);transform-origin:top;transform:scaleY(0)}
+#water{position:absolute;right:0;top:6.25%;width:26px;height:1px;background:var(--blue)}
+#gauge a{position:absolute;right:0;width:44px;height:6.8vh;max-height:44px;transform:translateY(-50%);display:flex;justify-content:flex-end;align-items:center}
+#gauge a::after{content:"";width:7px;height:1px;background:var(--grey);transition:width .4s,background .4s}
+#gauge a:hover::after,#gauge a.on::after{width:18px;background:var(--white)}
+#gauge span{position:absolute;right:28px;white-space:nowrap;font-size:14px;color:var(--soft);opacity:0;transform:translateX(8px);transition:.4s;pointer-events:none}
+#gauge a:hover span,#gauge a.on.show span,#gauge a:focus-visible span{opacity:1;transform:none}
+@media(max-width:760px){#gauge{right:7px;width:16px}#gauge a{pointer-events:none;width:16px}#gauge span{display:none}#water{width:12px}#gauge a.on::after{width:11px}}
